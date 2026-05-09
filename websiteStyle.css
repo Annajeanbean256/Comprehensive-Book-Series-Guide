@@ -1,0 +1,303 @@
+.navigation {
+  position: sticky;
+  top: 0;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: visible;
+  color: #fff5e3;
+  border-radius: 25px;
+  border-style: solid;
+  border-color: black;
+  background-color: #ffffc5;
+  margin: 10px;
+  z-index: 1000;
+}
+.navigation a {
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  color: black;
+}
+.dropdown {
+  position: relative;
+  top: 0;
+  float: left;
+  overflow: visible;
+}
+.dropdown .dropbtn {
+  font-size: 20px;
+  border: none;
+  outline: none;
+  color: black;
+  background-color: inherit;
+  font-family: inherit;
+  padding: 14px 16px;
+}
+.navigation a:hover, .dropdown:hover .dropbtn {
+  background-color: #ff910a;
+  color: black;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  z-index: 999;
+  background-color: #ffffc5;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #ff910a;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.content {
+  font-size: 20px;
+  text-align: center;
+  overflow: hidden;
+  color: black;
+  margin: 0px;
+}
+
+.content h2 {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin: 10px; 
+  font-size: 32px; 
+}
+
+hr {
+  border: none;
+  height: 2px;
+  background-color: #333;
+}
+p {
+  font-size: 19px;
+  font-weight: normal;
+  text-align: left;
+  line-height: 30px;
+}
+table, td, th {
+  padding: 5px 60px 10px 0px;
+  font-size: 22px;
+  margin: 5px;
+
+  text-align: left;
+}
+
+td {
+  font-size: 18px;
+  padding: 5px 10px 15px 30px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.image-grid {
+  padding-bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.series-text {
+  padding-bottom: 0px;
+  padding-left: 20px;
+
+  gap: 10px;
+}
+
+h3 {
+  padding: 10px;
+  margin: 0px;
+  font-size: 22px;
+  font-weight: medium;
+}
+
+table {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1200px;
+  border-collapse: collapse;
+}
+
+.pTitle {
+  font-size: 23px;
+  font-weight: normal;
+  text-align: center;
+}
+
+body {
+  background-color: #f1dd62;
+  font-family: "Cinzel", serif;
+  text-color: black;
+  float: center;
+  margin: 0px;
+}
+
+footer {
+  background-color: #ffffc5;
+  color: black;
+  padding: 10px;
+
+  border-radius: 25px 25px 0 0;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: center; 
+  gap: 60px; 
+  text-align: center;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column; 
+  min-width: 180px; 
+}
+
+.footer-column a {
+  text-decoration: underline;
+  color: black;
+  font-size: 15px;
+}
+
+.footer-column a:hover {
+  color: #ff910a;
+}
+
+.footer-column p {
+  margin: 0;
+  font-size: 15px;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+  padding-bottom: 10px;
+}
+
+.image-container {
+  background-color: #ff910a;
+  background-size: cover;
+  min-height: 50px;
+  min-width: 50px;
+  text-color: black;
+  text-align: center;
+  margin: 5px;
+  padding: 5px;
+  float: none;
+  display: inline-block;
+}
+
+.image-container2 {
+  background-color: #f1dd62;
+  background-size: cover;
+  min-height: 50px;
+  min-width: 50px;
+  text-color: black;
+  text-align: center;
+  margin: 5px;
+  padding: 15px;
+  font-size: 20px;
+  float: none;
+  display: inline-block;
+}
+
+figcaption {
+  font-size: 15px;
+  font-weight: normal;
+}
+
+figure {
+  display: inline-block;
+  text-align: center;
+  margin: 0;
+  float: none;
+}
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.flex-container > div {
+  margin: 0px;
+  padding: 10px 10px 10px; 
+}
+
+.column {
+  justify-content: left;
+  text-align: left;
+  display: inline-block;
+  width: 95%;
+  padding: 20px 15px 15px;
+  color: black;
+  border-radius: 25px;
+  padding: 10px;
+}
+
+@media screen and (max-width: 600px) {
+  .navigation {
+    width: 100%;
+  }
+
+  .navigation a {
+    width: 100%;
+  }
+
+  .image-container {
+    width: 100%;
+  }
+
+  .column {
+    width: 100%;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  td, th {
+    padding: 6px;
+  }
+
+  img {
+    width: 100%;
+  }
+  
+  .footer-container {
+    gap: 20px;
+  }
+
+  .footer-column {
+    min-width: 100%;
+  }
+}
